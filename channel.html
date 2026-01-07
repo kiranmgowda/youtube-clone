@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Channel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <button onclick="history.back()">⬅ Back</button>
+  <h2 style="margin-left:15px;">Channel</h2>
+</header>
+
+<!-- CHANNEL HEADER -->
+<section class="channel-header">
+  <img id="channelBanner" class="channel-banner">
+  <div class="channel-meta">
+    <img id="channelLogo" class="channel-logo">
+    <div>
+      <h2 id="channelName"></h2>
+      <p id="channelSubs"></p>
+    </div>
+  </div>
+  <p id="channelDesc" class="channel-desc"></p>
+</section>
+
+<!-- CHANNEL VIDEOS -->
+<main id="channelVideos" class="channel-videos"></main>
+
+<script src="channel.js"></script>
+</body>
+</html>

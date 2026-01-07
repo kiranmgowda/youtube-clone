@@ -1,0 +1,310 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Roboto, Arial;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+.dark {
+  background: #0f0f0f;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: white;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  height: 25px;
+  margin: 0 15px;
+}
+
+.search {
+  flex: 1;
+  display: flex;
+}
+
+.search input {
+  width: 70%;
+  padding: 8px;
+}
+
+.search button {
+  padding: 8px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 60px;
+  width: 200px;
+  height: 100vh;
+  background: white;
+  padding: 10px;
+}
+
+.sidebar.small {
+  width: 60px;
+}
+
+.sidebar p {
+  padding: 10px;
+  cursor: pointer;
+}
+
+main {
+  margin-left: 220px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+main.small {
+  margin-left: 80px;
+}
+
+.video {
+  cursor: pointer;
+}
+
+.video img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video h4 {
+  font-size: 14px;
+}
+
+.shimmer {
+  height: 180px;
+  background: linear-gradient(90deg,#eee,#ddd,#eee);
+  animation: load 1.5s infinite;
+}
+
+@keyframes load {
+  0% {background-position:-200px;}
+  100% {background-position:200px;}
+}
+
+iframe {
+  width: 100%;
+  height: 500px;
+  border: none;
+}
+
+.actions {
+  padding: 15px;
+}
+.shorts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.short-video iframe {
+  width: 320px;
+  height: 570px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+}
+.sidebar p:hover {
+  background: #e5e5e5;
+  border-radius: 10px;
+}
+.dark iframe {
+  background: black;
+}
+/* ---------- SUBSCRIPTIONS PAGE ---------- */
+
+.subs-page {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.channel-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.channel-card:hover {
+  background: #f0f0f0;
+}
+
+.channel-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.channel-info h3 {
+  margin-bottom: 5px;
+}
+
+.channel-info p {
+  font-size: 14px;
+  color: gray;
+}
+
+.channel-info .desc {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* DARK MODE SUPPORT */
+.dark .channel-card {
+  background: #1e1e1e;
+}
+
+.dark .channel-card:hover {
+  background: #2a2a2a;
+}
+/* ---------- CHANNEL PAGE ---------- */
+
+.channel-header {
+  padding: 20px;
+}
+
+.channel-banner {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.channel-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.channel-logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.channel-desc {
+  margin-top: 10px;
+  max-width: 800px;
+  color: gray;
+}
+
+.channel-videos {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+/* ---------- SUBSCRIBE BUTTON ---------- */
+
+.actions button {
+  padding: 10px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ---------- UNSUBSCRIBE BUTTON ---------- */
+
+.unsub-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  font-size: 12px;
+  background: #e5e5e5;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.unsub-btn:hover {
+  background: #d4d4d4;
+}
+
+/* DARK MODE */
+.dark .unsub-btn {
+  background: #333;
+  color: white;
+}
+/* HISTORY & WATCH LATER */
+
+#historyContainer,
+#watchLaterContainer {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+/* HISTORY & WATCH LATER UI */
+
+.list-page {
+  padding: 20px;
+}
+
+.video-card-small {
+  display: flex;
+  gap: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  background: white;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.video-card-small img {
+  width: 160px;
+  border-radius: 10px;
+}
+
+.video-card-small h4 {
+  font-size: 14px;
+}
+
+.dark .video-card-small {
+  background: #1e1e1e;
+}
+/* ---------- DARK MODE GLOBAL ---------- */
+
+.dark {
+  background: #0f0f0f;
+  color: #ffffff;
+}
+
+.dark .navbar,
+.dark .sidebar {
+  background: #181818;
+}
+
+.dark input {
+  background: #121212;
+  color: white;
+  border: 1px solid #333;
+}
+
+.dark .video,
+.dark .video-card-small,
+.dark .channel-card {
+  background: #1e1e1e;
+}
+
+.dark .sidebar p:hover {
+  background: #2a2a2a;
+}
